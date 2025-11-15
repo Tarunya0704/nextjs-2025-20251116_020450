@@ -1,0 +1,15 @@
+Project: nextjs-2025-20251116_020450
+Created: 2025-11-16 02:05:05
+Figma URL: https://www.figma.com/design/oWK4dPW26jwz4I3dncfu6S/NextJS--2025--main-?node-id=0-1&p=f&t=JJoYVUTMyUue9XWQ-0
+Figma File ID: oWK4dPW26jwz4I3dncfu6S
+
+Design System:
+  Colors: 20
+  Typography: 13
+  Spacing: 11
+  Border Radius: 6
+  Shadows: 2
+
+Pages: 1
+Components: 3
+Images: 5
